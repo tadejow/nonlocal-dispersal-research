@@ -1,0 +1,8 @@
+[deps]
+BifurcationKit = "0f109fa4-8a5d-4b75-95aa-f515264e7665"
+DelimitedFiles = "8bb1440f-4735-579b-a4ab-409b98df4dab"
+KrylovKit = "0b1a1467-8014-51b9-945f-bf0ae24f4b77"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+
+[compat]
+julia = "1.10"
