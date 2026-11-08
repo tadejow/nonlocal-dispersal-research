@@ -7,7 +7,7 @@
 # is the radial generalised Gaussian j_p(r) = C_p exp(-λ_p r^p), p = 1, 2, 4,
 # with unit mass and E|z|^2 = m2 (= 1 as there); δ = 0 is the symmetric case.
 #
-# Cluster (GUI): start this file, or one of jobs/asym_2d_p*_delta*.jl, with
+# Cluster (GUI): start this file, or one of the job files asym_2d_p*_delta*.jl, with
 # julia/Project.toml as dependencies. No command-line arguments are needed:
 # edit the block "CELL 3: RUN" at the bottom (preset and overrides).
 #

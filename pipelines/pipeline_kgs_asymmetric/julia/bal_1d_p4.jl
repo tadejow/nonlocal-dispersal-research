@@ -6,7 +6,7 @@
 # GUI: script = this file, dependencies = julia/Project.toml, 4 CPUs, 8 GB RAM.
 # Output: pipelines/pipeline_kgs_asymmetric/output/julia_bifurcation_1d/  (tag *_dv2_bal-random1_*)
 # ==============================================================================
-include(joinpath(@__DIR__, "..", "run-bifurcation-asym-1d.jl"))
+include(joinpath(@__DIR__, "run-bifurcation-asym-1d.jl"))
 
 run_1d("server"; kernel = "balanced", profile = "random", p = [4.0], delta = [0.0, 0.5, 1.0, 2.0, 3.0],
        switch = 2, blas_threads = 4)

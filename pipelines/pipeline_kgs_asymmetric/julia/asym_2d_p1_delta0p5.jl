@@ -4,6 +4,6 @@
 # GUI: script = this file, dependencies = julia/Project.toml, 4 CPUs, 16 GB RAM.
 # Output: pipelines/pipeline_kgs_asymmetric/output/julia_bifurcation_2d/  (tag *_dv2_*)
 # ==============================================================================
-include(joinpath(@__DIR__, "..", "run-bifurcation-asym-2d.jl"))
+include(joinpath(@__DIR__, "run-bifurcation-asym-2d.jl"))
 
 run_2d("server"; p = [1.0], delta = [0.5], blas_threads = 4)

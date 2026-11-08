@@ -122,14 +122,14 @@ stable state exists (the log says whether this is concentration, `ess_max > 0`).
 | `Runner.jl` | environment activation, continuation driver, output |
 | `run-bifurcation-asym-1d.jl` | 1D experiment: defaults (CELL 1), presets (CELL 2), run block (CELL 3) |
 | `run-bifurcation-asym-2d.jl` | 2D experiment: defaults, presets, run block |
-| `jobs/*.jl` | one cluster job per file, no arguments needed |
+| `test_*.jl`, `asym_*.jl`, `bal_*.jl`, `lin_*.jl` | one cluster job per file, no arguments needed (next to `Project.toml`, as the cluster requires) |
 | `plot_bifurcation.py` | figures in the style of the symmetric experiments (matplotlib) |
 | `Project.toml`, `Manifest.toml` | pinned environment (Julia 1.10, BifurcationKit 0.8.9) |
 
 ## Running on the cluster (GUI)
 
 For every job: environment **Julia 1.10**, dependencies **`julia/Project.toml`**,
-script one of `julia/jobs/*.jl`. The scripts activate and instantiate
+script one of the job files in `julia/` (`test_*.jl`, `asym_*.jl`, `bal_*.jl`, `lin_*.jl`), which lie in the same folder as `Project.toml`. The scripts activate and instantiate
 `julia/Project.toml` themselves, so they also work when started from another
 directory. Nothing has to be passed on the command line.
 

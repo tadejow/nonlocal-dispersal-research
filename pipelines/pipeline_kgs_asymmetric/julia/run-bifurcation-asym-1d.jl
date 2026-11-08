@@ -4,7 +4,7 @@
 # Counterpart of pipelines/pipeline_klausmeier/1d_simulations/run-bifurcation-1d.jl
 # (BifurcationKit, PALC in A), with profiles saved along the branch.
 #
-# Cluster (GUI): start this file, or one of jobs/asym_1d_p*.jl, with
+# Cluster (GUI): start this file, or one of the job files asym_1d_p*.jl, with
 # julia/Project.toml as dependencies. No command-line arguments are needed:
 # edit the block "CELL 3: RUN" at the bottom (preset and overrides).
 #
