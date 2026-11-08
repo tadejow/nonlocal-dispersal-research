@@ -100,3 +100,6 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+# Papers (manuscripts are kept locally, not on GitHub)
+papers/
